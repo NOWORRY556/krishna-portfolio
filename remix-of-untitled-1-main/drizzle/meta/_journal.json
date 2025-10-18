@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1760535273356,
+      "tag": "0000_clever_molten_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1760535349196,
+      "tag": "0001_chunky_vanisher",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1760549801246,
+      "tag": "0002_messy_monster_badoon",
+      "breakpoints": true
+    }
+  ]
+}
